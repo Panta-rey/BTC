@@ -2,15 +2,15 @@
   "schema": 1,
   "stage": "M2",
   "config_version": "1.0",
-  "mode": "daily",
-  "generated_at": "2026-11-29T15:28:30.101Z",
-  "week_id": "2026-11-22",
+  "mode": "weekly",
+  "generated_at": "2026-11-30T13:25:26.304Z",
+  "week_id": "2026-11-29",
   "price": {
-    "close": 61169.55,
-    "date": "2026-11-22",
+    "close": 59942.1,
+    "date": "2026-11-29",
     "source": "Bitstamp",
     "provenance": {
-      "bitstamp": 5582,
+      "bitstamp": 5583,
       "coinbase": 0,
       "coinmetrics_seed": 396,
       "aufgefuellt": 0,
@@ -18,15 +18,15 @@
     }
   },
   "today": {
-    "date": "2026-11-28",
-    "close": 59317.99,
-    "fng": 10,
+    "date": "2026-11-29",
+    "close": 59942.1,
+    "fng": 11,
     "note": "Tageswert, vorläufig, löst nichts aus"
   },
   "cycle_clock": {
     "ath": 124728,
     "ath_date": "2025-10-06",
-    "days_since_ath": 412,
+    "days_since_ath": 419,
     "halvings": [
       "2012-11-28",
       "2016-07-09",
@@ -34,78 +34,78 @@
       "2024-04-20"
     ],
     "last_halving": "2024-04-20",
-    "days_since_last_halving": 946,
+    "days_since_last_halving": 953,
     "next_halving": {
       "height": 1050000,
-      "blocks_left": 71915,
-      "estimate": "2028-05-19",
-      "tip_height": 978085,
-      "as_of": "2026-11-29"
+      "blocks_left": 71803,
+      "estimate": "2028-06-01",
+      "tip_height": 978197,
+      "as_of": "2026-11-30"
     }
   },
   "phase": {
     "id": 2,
     "name": "Aufwärtstrend",
     "since": "2026-08-30",
-    "weeks": 12,
+    "weeks": 13,
     "cycle_no": 4
   },
   "lamp": "aus",
   "action": {
-    "code": "HOLD",
+    "code": "RESERVE",
     "tranche": null,
-    "text": "Halten. Keine Aktion nötig."
+    "text": "Halten. Optional: Nachkauf mit der Reserve."
   },
   "engines": {
     "buy": {
-      "score": 66,
+      "score": 75,
       "zone": "aktiv",
       "coverage": 1,
       "families": {
         "bewertung": {
           "label": "Bewertung",
           "weight": 50,
-          "score": 82,
+          "score": 84,
           "available": true,
           "coverage": 1,
           "members": {
-            "mvrv_z": 96,
-            "p_rp": 70,
-            "p_200w": 97,
-            "mayer": 65
+            "mvrv_z": 98,
+            "p_rp": 72,
+            "p_200w": 98,
+            "mayer": 67
           }
         },
         "halter_stimmung": {
           "label": "Halter & Stimmung",
           "weight": 20,
-          "score": 61,
+          "score": 70,
           "available": true,
           "coverage": 0.6666666666666666,
           "members": {
             "supply_loss": 81,
             "reserve_risk": null,
-            "fng_fear_weeks": 40
+            "fng_fear_weeks": 58
           }
         },
         "miner": {
           "label": "Miner",
           "weight": 15,
-          "score": 8,
+          "score": 52,
           "available": true,
           "coverage": 1,
           "members": {
-            "puell": 15,
-            "hash_ribbons": 0
+            "puell": 44,
+            "hash_ribbons": 60
           }
         },
         "zeit": {
           "label": "Zeit",
           "weight": 15,
-          "score": 77,
+          "score": 78,
           "available": true,
           "coverage": 1,
           "members": {
-            "drawdown": 54,
+            "drawdown": 56,
             "months_since_ath": 100
           }
         }
@@ -229,7 +229,8 @@
     ]
   },
   "flags": {
-    "data_gap": false
+    "data_gap": false,
+    "alert": "buy_in_uptrend"
   },
   "tranches": {
     "B1": "2026-07-12",
@@ -241,10 +242,10 @@
   },
   "scores": {
     "mvrv_z": {
-      "value": 0.2556,
-      "pct": 6.730769230769231,
+      "value": 0.2171,
+      "pct": 5.769230769230769,
       "pct_basis": "voll",
-      "score_buy": 96,
+      "score_buy": 98,
       "score_sell": 0,
       "state_buy": "in_zone",
       "state_sell": "neutral",
@@ -252,10 +253,10 @@
       "missing": false
     },
     "p_rp": {
-      "value": 1.1497,
+      "value": 1.1317,
       "pct": null,
       "pct_basis": null,
-      "score_buy": 70,
+      "score_buy": 72,
       "score_sell": null,
       "state_buy": "in_zone",
       "state_sell": "fehlt",
@@ -263,10 +264,10 @@
       "missing": false
     },
     "p_200w": {
-      "value": 0.8973,
+      "value": 0.877,
       "pct": null,
       "pct_basis": null,
-      "score_buy": 97,
+      "score_buy": 98,
       "score_sell": null,
       "state_buy": "in_zone",
       "state_sell": "fehlt",
@@ -274,10 +275,10 @@
       "missing": false
     },
     "mayer": {
-      "value": 0.8457,
-      "pct": 12.980769230769232,
+      "value": 0.8371,
+      "pct": 11.538461538461538,
       "pct_basis": "voll",
-      "score_buy": 65,
+      "score_buy": 67,
       "score_sell": 0,
       "state_buy": "nahe",
       "state_sell": "neutral",
@@ -307,21 +308,21 @@
       "missing": true
     },
     "fng_fear_weeks": {
-      "value": 2,
+      "value": 3,
       "pct": null,
       "pct_basis": null,
-      "score_buy": 40,
+      "score_buy": 58,
       "score_sell": null,
-      "state_buy": "neutral",
+      "state_buy": "nahe",
       "state_sell": "fehlt",
       "stale": false,
       "missing": false
     },
     "puell": {
-      "value": 0.8993,
+      "value": 0.7178,
       "pct": null,
       "pct_basis": null,
-      "score_buy": 15,
+      "score_buy": 44,
       "score_sell": null,
       "state_buy": "neutral",
       "state_sell": "fehlt",
@@ -329,10 +330,10 @@
       "missing": false
     },
     "drawdown": {
-      "value": -50.96,
+      "value": -51.94,
       "pct": null,
       "pct_basis": null,
-      "score_buy": 54,
+      "score_buy": 56,
       "score_sell": null,
       "state_buy": "nahe",
       "state_sell": "fehlt",
@@ -340,7 +341,7 @@
       "missing": false
     },
     "months_since_ath": {
-      "value": 13.53,
+      "value": 13.76,
       "pct": null,
       "pct_basis": null,
       "score_buy": 100,
@@ -362,7 +363,7 @@
       "missing": false
     },
     "bmsb_ext": {
-      "value": 0.8243,
+      "value": 0.815,
       "pct": null,
       "pct_basis": null,
       "score_buy": null,
@@ -373,7 +374,7 @@
       "missing": false
     },
     "pi_cycle": {
-      "value": 0.5101,
+      "value": 0.5125,
       "pct": null,
       "pct_basis": null,
       "score_buy": null,
@@ -406,7 +407,7 @@
       "missing": true
     },
     "fng_4w": {
-      "value": 27.2,
+      "value": 19.5,
       "pct": null,
       "pct_basis": null,
       "score_buy": null,
@@ -417,7 +418,7 @@
       "missing": false
     },
     "funding_30d": {
-      "value": 0.00282,
+      "value": 0.00163,
       "pct": null,
       "pct_basis": null,
       "score_buy": null,
@@ -428,8 +429,8 @@
       "missing": false
     },
     "retail_attention": {
-      "value": 4586,
-      "pct": 19.230769230769234,
+      "value": 4103,
+      "pct": 13.942307692307693,
       "pct_basis": "voll",
       "score_buy": null,
       "score_sell": 0,
@@ -442,9 +443,9 @@
       "value": null,
       "pct": null,
       "pct_basis": null,
-      "score_buy": 0,
+      "score_buy": 60,
       "score_sell": null,
-      "state_buy": "neutral",
+      "state_buy": "nahe",
       "state_sell": "fehlt",
       "stale": false,
       "missing": false
@@ -452,9 +453,9 @@
   },
   "indicators": {
     "mvrv_z": {
-      "value": 0.2556,
+      "value": 0.2171,
       "unit": "σ",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "Coin Metrics (berechnet)",
       "stale": false,
@@ -465,27 +466,27 @@
         "parts": [
           {
             "label": "Marktkapitalisierung",
-            "value": 1229156323615,
+            "value": 1200605225332,
             "unit": "USD"
           },
           {
             "label": "Realized Cap",
-            "value": 1070279474794,
+            "value": 1065611090842,
             "unit": "USD"
           },
           {
             "label": "σ (ganze Historie)",
-            "value": 621585400839,
+            "value": 621778363701,
             "unit": "USD"
           }
         ],
-        "compact": "(1.23 Bio. − 1.07 Bio.) / 621.59 Mrd."
+        "compact": "(1.20 Bio. − 1.07 Bio.) / 621.78 Mrd."
       }
     },
     "realized_price": {
-      "value": 53205.64,
+      "value": 52965.31,
       "unit": "USD",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "Coin Metrics (berechnet)",
       "stale": false,
@@ -493,9 +494,9 @@
       "note": "Preis ÷ MVRV-Verhältnis"
     },
     "p_rp": {
-      "value": 1.1497,
+      "value": 1.1317,
       "unit": "×",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "Coin Metrics (berechnet)",
       "stale": false,
@@ -506,76 +507,76 @@
         "parts": [
           {
             "label": "Wochenschluss",
-            "value": 61170,
+            "value": 59942,
             "unit": "USD"
           },
           {
             "label": "Realized Price",
-            "value": 53206,
+            "value": 52965,
             "unit": "USD"
           }
         ],
-        "compact": "61'170 / 53'206"
+        "compact": "59'942 / 52'965"
       }
     },
     "p_200w": {
-      "value": 0.8973,
+      "value": 0.877,
       "unit": "×",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "Bitstamp",
       "stale": false,
       "missing": false,
       "note": null,
-      "sma200w": 68169.11,
+      "sma200w": 68350.09,
       "source_calc": {
         "formula": "Wochenschluss ÷ Schnitt der letzten 200 Wochenschlüsse",
         "parts": [
           {
             "label": "Wochenschluss",
-            "value": 61170,
+            "value": 59942,
             "unit": "USD"
           },
           {
             "label": "200-Wochen-Schnitt",
-            "value": 68169,
+            "value": 68350,
             "unit": "USD"
           }
         ],
-        "compact": "61'170 / 68'169"
+        "compact": "59'942 / 68'350"
       }
     },
     "mayer": {
-      "value": 0.8457,
+      "value": 0.8371,
       "unit": "×",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "Bitstamp",
       "stale": false,
       "missing": false,
       "note": null,
-      "sma200d": 72326.02,
+      "sma200d": 71607.89,
       "source_calc": {
         "formula": "Wochenschluss ÷ Schnitt der letzten 200 Tagesschlüsse",
         "parts": [
           {
             "label": "Wochenschluss",
-            "value": 61170,
+            "value": 59942,
             "unit": "USD"
           },
           {
             "label": "200-Tage-Schnitt",
-            "value": 72326,
+            "value": 71608,
             "unit": "USD"
           }
         ],
-        "compact": "61'170 / 72'326"
+        "compact": "59'942 / 71'608"
       }
     },
     "puell": {
-      "value": 0.8993,
+      "value": 0.7178,
       "unit": "×",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "Coin Metrics (berechnet)",
       "stale": false,
@@ -586,22 +587,22 @@
         "parts": [
           {
             "label": "Tageserlös",
-            "value": 30360905,
+            "value": 24056516,
             "unit": "USD"
           },
           {
             "label": "365-Tage-Schnitt",
-            "value": 33761691,
+            "value": 33515847,
             "unit": "USD"
           }
         ],
-        "compact": "30.36 Mio. / 33.76 Mio."
+        "compact": "24.06 Mio. / 33.52 Mio."
       }
     },
     "hash_ribbons": {
-      "value": "normal",
+      "value": "kapitulation",
       "unit": "Zustand",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "Coin Metrics (berechnet)",
       "stale": false,
@@ -613,22 +614,22 @@
         "parts": [
           {
             "label": "30-Tage-Schnitt",
-            "value": 1009066293,
+            "value": 993383524,
             "unit": "TH/s"
           },
           {
             "label": "60-Tage-Schnitt",
-            "value": 1008798091,
+            "value": 1009736669,
             "unit": "TH/s"
           }
         ],
-        "compact": "30 T 1.01 Mrd. gegen 60 T 1.01 Mrd."
+        "compact": "30 T 993.38 Mio. gegen 60 T 1.01 Mrd."
       }
     },
     "drawdown": {
-      "value": -50.96,
+      "value": -51.94,
       "unit": "%",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "Bitstamp",
       "stale": false,
@@ -639,7 +640,7 @@
         "parts": [
           {
             "label": "Wochenschluss",
-            "value": 61170,
+            "value": 59942,
             "unit": "USD"
           },
           {
@@ -648,13 +649,13 @@
             "unit": "USD"
           }
         ],
-        "compact": "61'170 / 124'728 − 1"
+        "compact": "59'942 / 124'728 − 1"
       }
     },
     "months_since_ath": {
-      "value": 13.53,
+      "value": 13.76,
       "unit": "Monate",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "Bitstamp",
       "stale": false,
@@ -670,17 +671,17 @@
           },
           {
             "label": "Tage seither",
-            "value": 412,
+            "value": 419,
             "unit": "Tage"
           }
         ],
-        "compact": "412 Tage / 30,44"
+        "compact": "419 Tage / 30,44"
       }
     },
     "days_since_halving": {
-      "value": 946,
+      "value": 953,
       "unit": "Tage",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "Halving-Tabelle",
       "stale": false,
@@ -692,9 +693,9 @@
       }
     },
     "bmsb_ext": {
-      "value": 0.8243,
+      "value": 0.815,
       "unit": "×",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "Bitstamp",
       "stale": false,
@@ -705,22 +706,22 @@
         "parts": [
           {
             "label": "Wochenschluss",
-            "value": 61170,
+            "value": 59942,
             "unit": "USD"
           },
           {
             "label": "Oberkante (max aus SMA 20 W und EMA 21 W)",
-            "value": 74210,
+            "value": 73551,
             "unit": "USD"
           }
         ],
-        "compact": "61'170 / 74'210"
+        "compact": "59'942 / 73'551"
       }
     },
     "pi_cycle": {
-      "value": 0.5101,
+      "value": 0.5125,
       "unit": "×",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "Bitstamp",
       "stale": false,
@@ -731,22 +732,22 @@
         "parts": [
           {
             "label": "111-Tage-Schnitt",
-            "value": 76270,
+            "value": 75995,
             "unit": "USD"
           },
           {
             "label": "350-Tage-Schnitt",
-            "value": 74758,
+            "value": 74142,
             "unit": "USD"
           }
         ],
-        "compact": "76'270 / (2 × 74'758)"
+        "compact": "75'995 / (2 × 74'142)"
       }
     },
     "fng_fear_weeks": {
-      "value": 2,
+      "value": 3,
       "unit": "Wochen",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "alternative.me",
       "stale": false,
@@ -758,9 +759,9 @@
       }
     },
     "fng_4w": {
-      "value": 27.2,
+      "value": 19.5,
       "unit": "0–100",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "alternative.me",
       "stale": false,
@@ -771,16 +772,16 @@
         "parts": [
           {
             "label": "Tageswert",
-            "value": 10,
+            "value": 11,
             "unit": "0–100"
           }
         ]
       }
     },
     "funding_30d": {
-      "value": 0.00282,
+      "value": 0.00163,
       "unit": "% / 8 h",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "Deribit",
       "stale": false,
@@ -792,9 +793,9 @@
       }
     },
     "retail_attention": {
-      "value": 4586,
+      "value": 4103,
       "unit": "Aufrufe/Tag",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "Wikimedia",
       "stale": false,
@@ -808,7 +809,7 @@
     "supply_loss": {
       "value": 48.59,
       "unit": "%",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "manuell",
       "stale": false,
@@ -848,7 +849,7 @@
     "cycle_clock": {
       "value": 0,
       "unit": "Tage",
-      "as_of": "2026-11-22",
+      "as_of": "2026-11-29",
       "age_days": 0,
       "source": "Halving-Tabelle",
       "stale": false,
@@ -859,14 +860,14 @@
   },
   "filters": {
     "bmsb": {
-      "lower": 73741.21,
-      "upper": 74210.32,
-      "as_of": "2026-11-22"
+      "lower": 72913.21,
+      "upper": 73551.15,
+      "as_of": "2026-11-29"
     },
     "sth_rp": {
       "value": 74711,
       "as_of": "2026-11-15",
-      "age_days": 7,
+      "age_days": 14,
       "stale": false,
       "source": "manuell (Reihe)",
       "missing": false,
@@ -875,8 +876,8 @@
   },
   "manual": {
     "readings": {
-      "sth_rp": 51,
-      "supply_loss": 51,
+      "sth_rp": 52,
+      "supply_loss": 52,
       "reserve_risk": 0,
       "rhodl": 0,
       "lth_dist": 0
@@ -1013,51 +1014,51 @@
   "sources": {
     "price_bitstamp": {
       "ok": true,
-      "last": "2026-11-28",
+      "last": "2026-11-29",
       "error": null,
-      "at": "2026-11-29T15:28:25.452Z"
+      "at": "2026-11-30T13:25:24.113Z"
     },
     "price_coinbase": {
       "ok": true,
-      "last": "2026-11-28",
+      "last": "2026-11-29",
       "error": null,
-      "at": "2026-11-29T15:28:25.543Z"
+      "at": "2026-11-30T13:25:24.161Z"
     },
     "coinmetrics": {
       "ok": true,
-      "last": "2026-11-28",
+      "last": "2026-11-29",
       "error": null,
-      "at": "2026-11-29T15:28:27.169Z"
+      "at": "2026-11-30T13:25:24.388Z"
     },
     "fng": {
       "ok": true,
-      "last": "2026-11-28",
+      "last": "2026-11-29",
       "error": null,
-      "at": "2026-11-29T15:28:27.608Z"
+      "at": "2026-11-30T13:25:24.527Z"
     },
     "wiki_en": {
       "ok": true,
-      "last": "2026-11-28",
+      "last": "2026-11-29",
       "error": null,
-      "at": "2026-11-29T15:28:28.101Z"
+      "at": "2026-11-30T13:25:24.753Z"
     },
     "wiki_de": {
       "ok": true,
-      "last": "2026-11-28",
+      "last": "2026-11-29",
       "error": null,
-      "at": "2026-11-29T15:28:28.694Z"
+      "at": "2026-11-30T13:25:24.918Z"
     },
     "funding_deribit": {
       "ok": true,
-      "last": "2026-11-28",
+      "last": "2026-11-29",
       "error": null,
-      "at": "2026-11-29T15:28:29.273Z"
+      "at": "2026-11-30T13:25:25.355Z"
     },
     "network": {
       "ok": true,
-      "last": "2026-11-29",
+      "last": "2026-11-30",
       "error": null,
-      "at": "2026-11-29T15:28:30.054Z"
+      "at": "2026-11-30T13:25:26.240Z"
     }
   },
   "attribution": [

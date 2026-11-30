@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-11-29T15:28:30.564Z",
+  "generated_at": "2026-11-30T13:25:26.677Z",
   "config_version": "1.0",
   "events": [
     {
@@ -542,6 +542,15 @@
       "phase": 2,
       "config_version": "1.0",
       "notified_at": "2026-11-17T20:43:25.923Z"
+    },
+    {
+      "id": "2026-11-29:RESERVE",
+      "week_id": "2026-11-29",
+      "type": "RESERVE",
+      "text": "Ausserordentliche Kaufgelegenheit: Kauf-Score 75 im Aufwärtstrend. Reserve einsetzbar.",
+      "phase": 2,
+      "config_version": "1.0",
+      "notified_at": "2026-11-30T13:25:26.677Z"
     }
   ]
 }
