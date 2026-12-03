@@ -3,14 +3,14 @@
   "stage": "M2",
   "config_version": "1.0",
   "mode": "daily",
-  "generated_at": "2026-12-02T02:09:09.863Z",
+  "generated_at": "2026-12-03T07:02:42.967Z",
   "week_id": "2026-11-29",
   "price": {
     "close": 59942.1,
     "date": "2026-11-29",
     "source": "Bitstamp",
     "provenance": {
-      "bitstamp": 5585,
+      "bitstamp": 5586,
       "coinbase": 0,
       "coinmetrics_seed": 396,
       "aufgefuellt": 0,
@@ -18,8 +18,8 @@
     }
   },
   "today": {
-    "date": "2026-12-01",
-    "close": 59625.05,
+    "date": "2026-12-02",
+    "close": 58862.98,
     "fng": 12,
     "note": "Tageswert, vorläufig, löst nichts aus"
   },
@@ -37,10 +37,10 @@
     "days_since_last_halving": 953,
     "next_halving": {
       "height": 1050000,
-      "blocks_left": 71591,
-      "estimate": "2028-05-22",
-      "tip_height": 978409,
-      "as_of": "2026-12-02"
+      "blocks_left": 71412,
+      "estimate": "2028-05-10",
+      "tip_height": 978588,
+      "as_of": "2026-12-03"
     }
   },
   "phase": {
@@ -58,7 +58,7 @@
   },
   "engines": {
     "buy": {
-      "score": 75,
+      "score": 77,
       "zone": "aktiv",
       "coverage": 1,
       "families": {
@@ -78,11 +78,11 @@
         "halter_stimmung": {
           "label": "Halter & Stimmung",
           "weight": 20,
-          "score": 70,
+          "score": 79,
           "available": true,
           "coverage": 0.6666666666666666,
           "members": {
-            "supply_loss": 81,
+            "supply_loss": 100,
             "reserve_risk": null,
             "fng_fear_weeks": 58
           }
@@ -286,10 +286,10 @@
       "missing": false
     },
     "supply_loss": {
-      "value": 48.59,
+      "value": 55.28,
       "pct": null,
       "pct_basis": null,
-      "score_buy": 81,
+      "score_buy": 100,
       "score_sell": null,
       "state_buy": "in_zone",
       "state_sell": "fehlt",
@@ -807,7 +807,7 @@
       }
     },
     "supply_loss": {
-      "value": 48.59,
+      "value": 55.28,
       "unit": "%",
       "as_of": "2026-11-29",
       "age_days": 0,
@@ -865,9 +865,9 @@
       "as_of": "2026-11-29"
     },
     "sth_rp": {
-      "value": 74711,
-      "as_of": "2026-11-15",
-      "age_days": 14,
+      "value": 71315,
+      "as_of": "2026-11-29",
+      "age_days": 0,
       "stale": false,
       "source": "manuell (Reihe)",
       "missing": false,
@@ -940,6 +940,10 @@
         {
           "d": "2026-11-15",
           "v": 74711
+        },
+        {
+          "d": "2026-11-29",
+          "v": 71315
         }
       ],
       "supply_in_profit": [
@@ -998,6 +1002,10 @@
         {
           "d": "2026-11-15",
           "v": 51.41
+        },
+        {
+          "d": "2026-11-29",
+          "v": 44.72
         }
       ],
       "reserve_risk": [],
@@ -1014,51 +1022,51 @@
   "sources": {
     "price_bitstamp": {
       "ok": true,
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "error": null,
-      "at": "2026-12-02T02:09:06.919Z"
+      "at": "2026-12-03T07:02:40.294Z"
     },
     "price_coinbase": {
       "ok": true,
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "error": null,
-      "at": "2026-12-02T02:09:06.980Z"
+      "at": "2026-12-03T07:02:40.355Z"
     },
     "coinmetrics": {
       "ok": true,
-      "last": "2026-11-30",
+      "last": "2026-12-02",
       "error": null,
-      "at": "2026-12-02T02:09:07.321Z"
+      "at": "2026-12-03T07:02:40.680Z"
     },
     "fng": {
       "ok": true,
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "error": null,
-      "at": "2026-12-02T02:09:07.664Z"
+      "at": "2026-12-03T07:02:41.002Z"
     },
     "wiki_en": {
       "ok": true,
-      "last": "2026-11-30",
+      "last": "2026-12-01",
       "error": null,
-      "at": "2026-12-02T02:09:08.263Z"
+      "at": "2026-12-03T07:02:41.395Z"
     },
     "wiki_de": {
       "ok": true,
-      "last": "2026-11-30",
+      "last": "2026-12-02",
       "error": null,
-      "at": "2026-12-02T02:09:08.737Z"
+      "at": "2026-12-03T07:02:41.773Z"
     },
     "funding_deribit": {
       "ok": true,
-      "last": "2026-12-01",
+      "last": "2026-12-02",
       "error": null,
-      "at": "2026-12-02T02:09:09.316Z"
+      "at": "2026-12-03T07:02:42.299Z"
     },
     "network": {
       "ok": true,
-      "last": "2026-12-02",
+      "last": "2026-12-03",
       "error": null,
-      "at": "2026-12-02T02:09:09.809Z"
+      "at": "2026-12-03T07:02:42.910Z"
     }
   },
   "attribution": [

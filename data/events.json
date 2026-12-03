@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T02:09:10.154Z",
+  "generated_at": "2026-12-03T07:02:43.295Z",
   "config_version": "1.0",
   "events": [
     {
@@ -547,21 +547,21 @@
       "id": "2026-11-29:RESERVE",
       "week_id": "2026-11-29",
       "type": "RESERVE",
-      "text": "Ausserordentliche Kaufgelegenheit: Kauf-Score 75 im Aufwärtstrend. Reserve einsetzbar.",
+      "text": "Ausserordentliche Kaufgelegenheit: Kauf-Score 77 im Aufwärtstrend. Reserve einsetzbar.",
       "phase": 2,
       "config_version": "1.0",
       "notified_at": "2026-11-30T13:25:26.677Z"
     },
     {
       "id": "2026-12:MONTHLY_MANUAL",
-      "week_id": "2026-12-02",
+      "week_id": "2026-12-03",
       "type": "MONTHLY_MANUAL",
       "text": "Monatliche Handeingabe: Angebot im Gewinn und STH-Realized-Price ablesen und eintragen. In den Einstellungen der Seite je Kennzahl auf „↗ Chart öffnen“, Wert eintragen, „✓ Speichern“ tippen und das vorbereitete Issue mit „Create“ abschicken. Das hebt die Abdeckung des Kauf-Motors von 80 auf 100 Prozent.",
       "offen": [
         "supply_in_profit",
         "sth_realized_price"
       ],
-      "notified_at": "2026-12-02T02:09:10.154Z"
+      "notified_at": "2026-12-03T07:02:43.295Z"
     }
   ]
 }
