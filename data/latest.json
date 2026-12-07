@@ -2,8 +2,8 @@
   "schema": 1,
   "stage": "M2",
   "config_version": "1.0",
-  "mode": "weekly",
-  "generated_at": "2026-12-07T13:07:42.846Z",
+  "mode": "daily",
+  "generated_at": "2026-12-07T19:06:10.007Z",
   "week_id": "2026-12-06",
   "price": {
     "close": 46405.63,
@@ -37,9 +37,9 @@
     "days_since_last_halving": 960,
     "next_halving": {
       "height": 1050000,
-      "blocks_left": 70841,
-      "estimate": "2028-05-13",
-      "tip_height": 979159,
+      "blocks_left": 70816,
+      "estimate": "2028-05-16",
+      "tip_height": 979184,
       "as_of": "2026-12-07"
     }
   },
@@ -289,7 +289,7 @@
       "missing": false
     },
     "supply_loss": {
-      "value": 55.28,
+      "value": 56.69,
       "pct": null,
       "pct_basis": null,
       "score_buy": 100,
@@ -421,7 +421,7 @@
       "missing": false
     },
     "funding_30d": {
-      "value": -0.00473,
+      "value": -0.00476,
       "pct": null,
       "pct_basis": null,
       "score_buy": null,
@@ -432,8 +432,8 @@
       "missing": false
     },
     "retail_attention": {
-      "value": 4314,
-      "pct": 17.78846153846154,
+      "value": 4405,
+      "pct": 18.269230769230766,
       "pct_basis": "voll",
       "score_buy": null,
       "score_sell": 0,
@@ -782,7 +782,7 @@
       }
     },
     "funding_30d": {
-      "value": -0.00473,
+      "value": -0.00476,
       "unit": "% / 8 h",
       "as_of": "2026-12-06",
       "age_days": 0,
@@ -796,7 +796,7 @@
       }
     },
     "retail_attention": {
-      "value": 4314,
+      "value": 4405,
       "unit": "Aufrufe/Tag",
       "as_of": "2026-12-06",
       "age_days": 0,
@@ -810,7 +810,7 @@
       }
     },
     "supply_loss": {
-      "value": 55.28,
+      "value": 56.69,
       "unit": "%",
       "as_of": "2026-12-06",
       "age_days": 0,
@@ -868,9 +868,9 @@
       "as_of": "2026-12-06"
     },
     "sth_rp": {
-      "value": 71315,
-      "as_of": "2026-11-29",
-      "age_days": 7,
+      "value": 64913,
+      "as_of": "2026-12-06",
+      "age_days": 0,
       "stale": false,
       "source": "manuell (Reihe)",
       "missing": false,
@@ -947,6 +947,10 @@
         {
           "d": "2026-11-29",
           "v": 71315
+        },
+        {
+          "d": "2026-12-06",
+          "v": 64913
         }
       ],
       "supply_in_profit": [
@@ -1009,6 +1013,10 @@
         {
           "d": "2026-11-29",
           "v": 44.72
+        },
+        {
+          "d": "2026-12-06",
+          "v": 43.31
         }
       ],
       "reserve_risk": [],
@@ -1027,49 +1035,49 @@
       "ok": true,
       "last": "2026-12-06",
       "error": null,
-      "at": "2026-12-07T13:07:40.953Z"
+      "at": "2026-12-07T19:06:06.265Z"
     },
     "price_coinbase": {
       "ok": true,
       "last": "2026-12-06",
       "error": null,
-      "at": "2026-12-07T13:07:41.007Z"
+      "at": "2026-12-07T19:06:06.312Z"
     },
     "coinmetrics": {
       "ok": true,
       "last": "2026-12-06",
       "error": null,
-      "at": "2026-12-07T13:07:41.139Z"
+      "at": "2026-12-07T19:06:06.722Z"
     },
     "fng": {
       "ok": true,
       "last": "2026-12-06",
       "error": null,
-      "at": "2026-12-07T13:07:41.326Z"
+      "at": "2026-12-07T19:06:07.121Z"
     },
     "wiki_en": {
       "ok": true,
-      "last": "2026-12-05",
+      "last": "2026-12-06",
       "error": null,
-      "at": "2026-12-07T13:07:41.396Z"
+      "at": "2026-12-07T19:06:07.706Z"
     },
     "wiki_de": {
       "ok": true,
       "last": "2026-12-06",
       "error": null,
-      "at": "2026-12-07T13:07:41.553Z"
+      "at": "2026-12-07T19:06:08.200Z"
     },
     "funding_deribit": {
       "ok": true,
       "last": "2026-12-06",
       "error": null,
-      "at": "2026-12-07T13:07:42.032Z"
+      "at": "2026-12-07T19:06:08.756Z"
     },
     "network": {
       "ok": true,
       "last": "2026-12-07",
       "error": null,
-      "at": "2026-12-07T13:07:42.789Z"
+      "at": "2026-12-07T19:06:09.972Z"
     }
   },
   "attribution": [
