@@ -3,14 +3,14 @@
   "stage": "M2",
   "config_version": "1.0",
   "mode": "daily",
-  "generated_at": "2026-12-07T19:06:10.007Z",
+  "generated_at": "2026-12-08T18:11:03.667Z",
   "week_id": "2026-12-06",
   "price": {
     "close": 46405.63,
     "date": "2026-12-06",
     "source": "Bitstamp",
     "provenance": {
-      "bitstamp": 5590,
+      "bitstamp": 5591,
       "coinbase": 0,
       "coinmetrics_seed": 396,
       "aufgefuellt": 0,
@@ -18,9 +18,9 @@
     }
   },
   "today": {
-    "date": "2026-12-06",
-    "close": 46405.63,
-    "fng": 8,
+    "date": "2026-12-07",
+    "close": 47408.34,
+    "fng": 6,
     "note": "Tageswert, vorläufig, löst nichts aus"
   },
   "cycle_clock": {
@@ -37,10 +37,10 @@
     "days_since_last_halving": 960,
     "next_halving": {
       "height": 1050000,
-      "blocks_left": 70816,
+      "blocks_left": 70687,
       "estimate": "2028-05-16",
-      "tip_height": 979184,
-      "as_of": "2026-12-07"
+      "tip_height": 979313,
+      "as_of": "2026-12-08"
     }
   },
   "phase": {
@@ -775,7 +775,7 @@
         "parts": [
           {
             "label": "Tageswert",
-            "value": 8,
+            "value": 6,
             "unit": "0–100"
           }
         ]
@@ -1033,51 +1033,51 @@
   "sources": {
     "price_bitstamp": {
       "ok": true,
-      "last": "2026-12-06",
+      "last": "2026-12-07",
       "error": null,
-      "at": "2026-12-07T19:06:06.265Z"
+      "at": "2026-12-08T18:11:00.496Z"
     },
     "price_coinbase": {
       "ok": true,
-      "last": "2026-12-06",
+      "last": "2026-12-07",
       "error": null,
-      "at": "2026-12-07T19:06:06.312Z"
+      "at": "2026-12-08T18:11:00.568Z"
     },
     "coinmetrics": {
       "ok": true,
-      "last": "2026-12-06",
+      "last": "2026-12-07",
       "error": null,
-      "at": "2026-12-07T19:06:06.722Z"
+      "at": "2026-12-08T18:11:00.923Z"
     },
     "fng": {
       "ok": true,
-      "last": "2026-12-06",
+      "last": "2026-12-07",
       "error": null,
-      "at": "2026-12-07T19:06:07.121Z"
+      "at": "2026-12-08T18:11:01.285Z"
     },
     "wiki_en": {
       "ok": true,
-      "last": "2026-12-06",
+      "last": "2026-12-07",
       "error": null,
-      "at": "2026-12-07T19:06:07.706Z"
+      "at": "2026-12-08T18:11:01.885Z"
     },
     "wiki_de": {
       "ok": true,
-      "last": "2026-12-06",
+      "last": "2026-12-07",
       "error": null,
-      "at": "2026-12-07T19:06:08.200Z"
+      "at": "2026-12-08T18:11:02.392Z"
     },
     "funding_deribit": {
       "ok": true,
-      "last": "2026-12-06",
+      "last": "2026-12-07",
       "error": null,
-      "at": "2026-12-07T19:06:08.756Z"
+      "at": "2026-12-08T18:11:03.081Z"
     },
     "network": {
       "ok": true,
-      "last": "2026-12-07",
+      "last": "2026-12-08",
       "error": null,
-      "at": "2026-12-07T19:06:09.972Z"
+      "at": "2026-12-08T18:11:03.617Z"
     }
   },
   "attribution": [
