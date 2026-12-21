@@ -1,6 +1,6 @@
 # Backtest
 
-Konfiguration `1.0` · 676 Wochen ab 2014-01-05 bis 2026-12-13 · Gebühr 0.5 % pro Transaktion · Kernposition 40 %
+Konfiguration `1.0` · 677 Wochen ab 2014-01-05 bis 2026-12-20 · Gebühr 0.5 % pro Transaktion · Kernposition 40 %
 
 > Startkapital: 1 BTC, kein Cash. Kauftranchen vor dem ersten Verkauf sind deshalb nicht finanzierbar – das betrifft das Tief 2015. Für Tiefs zählt daher vor allem der Zeitpunkt des Phaseneintritts.
 
@@ -10,10 +10,10 @@ Konfiguration `1.0` · 676 Wochen ab 2014-01-05 bis 2026-12-13 · Gebühr 0.5 % 
 
 | Strategie | BTC am Ende | Cash | Wert | Grösster Rückgang | Transaktionen |
 |---|---|---|---|---|---|
-| Halten | 1.0000 | – | 47'577 | – | 0 |
-| Ampel | 4.3560 | 0 | 207'246 | -76.6 % | 18 |
-| Sparplan | 52.6291 | 0 | 2'503'938 | – | 156 |
-| Sparplan mit Faktor | 57.7928 | 4'000 | 2'753'611 | – | 156 |
+| Halten | 1.0000 | – | 46'406 | – | 0 |
+| Ampel | 4.3560 | 0 | 202'146 | -76.6 % | 18 |
+| Sparplan | 52.6291 | 0 | 2'442'320 | – | 156 |
+| Sparplan mit Faktor | 57.7928 | 4'000 | 2'685'947 | – | 156 |
 
 Ampel gegen Halten: ✓ 4.3560 BTC statt 1,0000 BTC (plus 0 Cash).
 
@@ -124,7 +124,7 @@ Konvergenz in der nächstgelegenen Woche: 1 Indikatoren in Zone aus 1 Familien (
 | 2025-10-12 | 2025-11-02 | 3 Verteilung | 4 | 115'090 | 110'530 |
 | 2025-11-09 | 2026-07-05 | 4 Abwärtstrend | 35 | 104'705 | 63'587 |
 | 2026-07-12 | 2026-08-23 | 1 Akkumulation | 7 | 63'743 | 77'716 |
-| 2026-08-30 | 2026-12-13 | 2 Aufwärtstrend | 16 | 77'702 | 47'577 |
+| 2026-08-30 | 2026-12-20 | 2 Aufwärtstrend | 17 | 77'702 | 46'406 |
 
 ## Transaktionen
 
@@ -157,7 +157,7 @@ Konvergenz in der nächstgelegenen Woche: 1 Indikatoren in Zone aus 1 Familien (
 | PHASE_CHANGE | 11 |
 | TRANCHE_DUE | 15 |
 | TREND_BREAK | 3 |
-| RESERVE | 8 |
+| RESERVE | 9 |
 
 ## Datenabdeckung
 
@@ -179,12 +179,12 @@ Konvergenz in der nächstgelegenen Woche: 1 Indikatoren in Zone aus 1 Familien (
 
 ## Laufender Abschnitt
 
-Phase 2 Aufwärtstrend seit 2026-08-30 (16 Wochen). Aktiver Motor: Verkauf.
+Phase 2 Aufwärtstrend seit 2026-08-30 (17 Wochen). Aktiver Motor: Verkauf.
 
 | | Woche | Kurs | Score | Gates | Familien |
 |---|---|---|---|---|---|
 | stärkste Woche | 2026-10-04 | 86'510 | 5 | E1=✗ E2=✗ | {"zeit_trend":4,"rel_bewertung":1,"halter":null,"euphorie":14} |
-| jetzt | 2026-12-13 | 47'577 | 0 | E1=✗ E2=✗ | {"zeit_trend":0,"rel_bewertung":0,"halter":null,"euphorie":0} |
+| jetzt | 2026-12-20 | 46'406 | 0 | E1=✗ E2=✗ | {"zeit_trend":0,"rel_bewertung":0,"halter":null,"euphorie":0} |
 
 Bedingungen für den nächsten Schritt:
 
@@ -196,4 +196,4 @@ Bedingungen für den nächsten Schritt:
 
 ## Aktueller Stand
 
-Phase 2 Aufwärtstrend seit 2026-08-30 · Kauf-Motor 88 · Verkauf-Motor 0 · Zähler 0 von 2
+Phase 2 Aufwärtstrend seit 2026-08-30 · Kauf-Motor 92 · Verkauf-Motor 0 · Zähler 0 von 2
