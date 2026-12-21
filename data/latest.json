@@ -2,8 +2,8 @@
   "schema": 1,
   "stage": "M2",
   "config_version": "1.0",
-  "mode": "weekly",
-  "generated_at": "2026-12-21T10:24:33.660Z",
+  "mode": "daily",
+  "generated_at": "2026-12-21T14:59:40.010Z",
   "week_id": "2026-12-20",
   "price": {
     "close": 46406.22,
@@ -37,9 +37,9 @@
     "days_since_last_halving": 974,
     "next_halving": {
       "height": 1050000,
-      "blocks_left": 68950,
-      "estimate": "2028-04-28",
-      "tip_height": 981050,
+      "blocks_left": 68926,
+      "estimate": "2028-04-29",
+      "tip_height": 981074,
       "as_of": "2026-12-21"
     }
   },
@@ -1035,49 +1035,49 @@
       "ok": true,
       "last": "2026-12-20",
       "error": null,
-      "at": "2026-12-21T10:24:31.382Z"
+      "at": "2026-12-21T14:59:37.452Z"
     },
     "price_coinbase": {
       "ok": true,
       "last": "2026-12-20",
       "error": null,
-      "at": "2026-12-21T10:24:31.475Z"
+      "at": "2026-12-21T14:59:37.534Z"
     },
     "coinmetrics": {
       "ok": true,
       "last": "2026-12-20",
       "error": null,
-      "at": "2026-12-21T10:24:31.749Z"
+      "at": "2026-12-21T14:59:37.825Z"
     },
     "fng": {
       "ok": true,
       "last": "2026-12-20",
       "error": null,
-      "at": "2026-12-21T10:24:32.023Z"
+      "at": "2026-12-21T14:59:38.163Z"
     },
     "wiki_en": {
       "ok": true,
       "last": "2026-12-19",
       "error": null,
-      "at": "2026-12-21T10:24:32.337Z"
+      "at": "2026-12-21T14:59:38.286Z"
     },
     "wiki_de": {
       "ok": true,
       "last": "2026-12-19",
       "error": null,
-      "at": "2026-12-21T10:24:32.483Z"
+      "at": "2026-12-21T14:59:38.809Z"
     },
     "funding_deribit": {
       "ok": true,
       "last": "2026-12-20",
       "error": null,
-      "at": "2026-12-21T10:24:33.039Z"
+      "at": "2026-12-21T14:59:39.373Z"
     },
     "network": {
       "ok": true,
       "last": "2026-12-21",
       "error": null,
-      "at": "2026-12-21T10:24:33.617Z"
+      "at": "2026-12-21T14:59:39.963Z"
     }
   },
   "attribution": [
