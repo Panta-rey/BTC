@@ -2,8 +2,8 @@
   "schema": 1,
   "stage": "M2",
   "config_version": "1.0",
-  "mode": "weekly",
-  "generated_at": "2026-12-28T11:14:15.621Z",
+  "mode": "daily",
+  "generated_at": "2026-12-28T16:26:33.938Z",
   "week_id": "2026-12-27",
   "price": {
     "close": 49250.89,
@@ -37,9 +37,9 @@
     "days_since_last_halving": 981,
     "next_halving": {
       "height": 1050000,
-      "blocks_left": 68006,
-      "estimate": "2028-02-23",
-      "tip_height": 981994,
+      "blocks_left": 67972,
+      "estimate": "2028-02-25",
+      "tip_height": 982028,
       "as_of": "2026-12-28"
     }
   },
@@ -432,7 +432,7 @@
       "missing": false
     },
     "retail_attention": {
-      "value": 4407,
+      "value": 4418,
       "pct": 19.230769230769234,
       "pct_basis": "voll",
       "score_buy": null,
@@ -796,7 +796,7 @@
       }
     },
     "retail_attention": {
-      "value": 4407,
+      "value": 4418,
       "unit": "Aufrufe/Tag",
       "as_of": "2026-12-27",
       "age_days": 0,
@@ -1035,49 +1035,49 @@
       "ok": true,
       "last": "2026-12-27",
       "error": null,
-      "at": "2026-12-28T11:14:13.249Z"
+      "at": "2026-12-28T16:26:31.347Z"
     },
     "price_coinbase": {
       "ok": true,
       "last": "2026-12-27",
       "error": null,
-      "at": "2026-12-28T11:14:13.304Z"
+      "at": "2026-12-28T16:26:31.404Z"
     },
     "coinmetrics": {
       "ok": true,
       "last": "2026-12-27",
       "error": null,
-      "at": "2026-12-28T11:14:13.477Z"
+      "at": "2026-12-28T16:26:31.657Z"
     },
     "fng": {
       "ok": true,
       "last": "2026-12-27",
       "error": null,
-      "at": "2026-12-28T11:14:13.705Z"
+      "at": "2026-12-28T16:26:32.000Z"
     },
     "wiki_en": {
       "ok": true,
-      "last": "2026-12-27",
+      "last": "2026-12-26",
       "error": null,
-      "at": "2026-12-28T11:14:13.911Z"
+      "at": "2026-12-28T16:26:32.182Z"
     },
     "wiki_de": {
       "ok": true,
       "last": "2026-12-27",
       "error": null,
-      "at": "2026-12-28T11:14:14.160Z"
+      "at": "2026-12-28T16:26:32.756Z"
     },
     "funding_deribit": {
       "ok": true,
       "last": "2026-12-27",
       "error": null,
-      "at": "2026-12-28T11:14:14.719Z"
+      "at": "2026-12-28T16:26:33.296Z"
     },
     "network": {
       "ok": true,
       "last": "2026-12-28",
       "error": null,
-      "at": "2026-12-28T11:14:15.569Z"
+      "at": "2026-12-28T16:26:33.890Z"
     }
   },
   "attribution": [
