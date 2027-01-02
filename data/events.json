@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2027-01-01T14:52:23.043Z",
+  "generated_at": "2027-01-02T13:32:52.317Z",
   "config_version": "1.0",
   "events": [
     {
@@ -590,21 +590,21 @@
     },
     {
       "id": "2027:YEARLY_REVIEW",
-      "week_id": "2027-01-01",
+      "week_id": "2027-01-02",
       "type": "YEARLY_REVIEW",
       "text": "Jahres-Review: Backup exportiert? Kernposition noch passend? Quellen alle grün? Nach einem abgeschlossenen Zyklus zusätzlich den Backtest neu bewerten.",
-      "notified_at": "2027-01-01T14:52:23.043Z"
+      "notified_at": "2027-01-02T13:32:52.317Z"
     },
     {
       "id": "2027-01:MONTHLY_MANUAL",
-      "week_id": "2027-01-01",
+      "week_id": "2027-01-02",
       "type": "MONTHLY_MANUAL",
       "text": "Monatliche Handeingabe: Angebot im Gewinn und STH-Realized-Price ablesen und eintragen. In den Einstellungen der Seite je Kennzahl auf „↗ Chart öffnen“, Wert eintragen, „✓ Speichern“ tippen und das vorbereitete Issue mit „Create“ abschicken. Das hebt die Abdeckung des Kauf-Motors von 80 auf 100 Prozent.",
       "offen": [
         "supply_in_profit",
         "sth_realized_price"
       ],
-      "notified_at": "2027-01-01T14:52:23.043Z"
+      "notified_at": "2027-01-02T13:32:52.317Z"
     }
   ]
 }
